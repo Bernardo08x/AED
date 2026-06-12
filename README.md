@@ -2,11 +2,8 @@
 #include <string.h>
 #define MAX 50
 
-    
-
-
-    
-struct participante{
+struct participante
+{
     float busto;
     float cintura;
     float quadril;
@@ -23,8 +20,8 @@ struct participante{
     
     printf("\n --- CADASTRO DA PESSOA E MEDIDAS ---\n");
     
- printf("Digite o nome: ");
-scanf("%s", pessoas[total_pessoas].nome);
+    printf("Digite o nome: ");
+    scanf("%s", pessoas[total_pessoas].nome);
     
     printf("\nDigite o tamanho do busto / peitoral (cm): ");
     scanf("%f", &pessoas[total_pessoas].busto);
@@ -53,7 +50,8 @@ scanf("%s", pessoas[total_pessoas].nome);
     }
 }
 
- void listar_medidas(){
+ void listar_medidas()
+ {
      printf("\n --- TABELA DE MEDIDAS CADASTRADAS. ---\n");
      if (total_pessoas == 0){
          printf("Nenhum dado encontrado\n");
@@ -66,7 +64,8 @@ scanf("%s", pessoas[total_pessoas].nome);
          }
      }
  }
- void guia_primeiro_passos(){
+ void guia_primeiro_passos()
+ {
      int passo;
      printf("\n --- GUIA PARA INICIANTES NA COSTURA ---\n");
      printf("1. Materias basicos\n");
@@ -96,7 +95,8 @@ scanf("%s", pessoas[total_pessoas].nome);
          printf("\nOpcao invalida no guia.\n");
      }
  }
-   int main(){
+   int main()
+   {
        int opcao = -1;
        while (opcao!= 0){
            printf("\n --- SITEMA DE APOIO A COSTURA ---\n");
@@ -125,26 +125,10 @@ scanf("%s", pessoas[total_pessoas].nome);
                 break;
                 default: 
                 printf("Opcao inexistente!\n");
-                    
-           
-       
-        
-         
-         
-         
-         
-         
-         
-         
-         
-         
-         
-     }
- }
+        }
+    }
  
    
     
     return 0;
 }
-
-‎
